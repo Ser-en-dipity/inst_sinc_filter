@@ -1,0 +1,4 @@
+build/
+obj_der/
+*.csv
+*.vcd
